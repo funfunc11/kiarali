@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <g fill="none" stroke="url(#ring)" stroke-width="3" opacity="0.85">
+    <circle cx="800" cy="500" r="140"/>
+    <circle cx="800" cy="500" r="220"/>
+    <circle cx="800" cy="500" r="300"/>
+    <circle cx="800" cy="500" r="380"/>
+    <circle cx="800" cy="500" r="460"/>
+  </g>
+  <g stroke="#334155" stroke-width="1.5">
+    <line x1="0" y1="500" x2="1600" y2="500"/>
+    <line x1="800" y1="0" x2="800" y2="1000"/>
+  </g>
+  <rect x="570" y="420" width="460" height="160" rx="18" fill="#0f172a" stroke="#60a5fa" stroke-width="2.5"/>
+  <text x="800" y="492" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="44" font-weight="700">Vector Blueprint</text>
+  <text x="800" y="542" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="24">1600 × 1000 · SVG (Infinite Zoom)</text>
+</svg>
